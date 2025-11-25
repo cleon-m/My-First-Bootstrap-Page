@@ -1,0 +1,27 @@
+@font-face {
+    font-family: "epicgamer";
+    src: url(customfont.ttf);
+}
+
+@font-face {
+    font-family: "epicgamer2";
+    src: url(customfont2.ttf);
+}
+
+.hi {
+    display: inline-block;
+    font-family: epicgamer2; 
+    font-size: 72px;
+    background: linear-gradient(45deg, #FF0000, #FF7F00, #FFFF00, #00FF00, #0000FF, #4B0082, #8B00FF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 400% 400%;
+
+            animation: rainbowanim 10s ease infinite;
+}
+
+@keyframes rainbowanim {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
